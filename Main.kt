@@ -24,6 +24,7 @@ fun main() {
     endMessage(trys, secretPairs)
 }
 
+
 fun printTemporarily(text: String, seconds: Int) {
     print(text)
     Thread.sleep(seconds * 1000L)
